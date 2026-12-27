@@ -71,7 +71,8 @@ It fixes one named problem at a time. For a full review of a page, use a polish 
 [Remove AI Tells](https://github.com/DhiranReddy/remove-ai-tells) ·
 [SEO Launch](https://github.com/DhiranReddy/seo-launch) ·
 [Site Motion](https://github.com/DhiranReddy/site-motion) ·
-[UI Library Picker](https://github.com/DhiranReddy/ui-library-picker)
+[UI Library Picker](https://github.com/DhiranReddy/ui-library-picker) ·
+[Animation Toolkit](https://github.com/DhiranReddy/animation-toolkit)
 
 ## License
 
